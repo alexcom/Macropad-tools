@@ -1,0 +1,841 @@
+{
+  "devices": {
+    "3938_1192": {
+      "vid": 14648,
+      "pid": 4498,
+      "usage_page": 65280,
+      "usage": 2,
+      "firmware_file": "3key_v105.bin"
+    },
+    "1209_dcfa": {
+      "vid": 4617,
+      "pid": 56570,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 106,
+      "firmware_file": "3key_v106.bin"
+    },
+    "36ae_f101": {
+      "vid": 13998,
+      "pid": 61697,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f100": {
+      "vid": 13998,
+      "pid": 61696,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f070": {
+      "vid": 13998,
+      "pid": 61552,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f069": {
+      "vid": 13998,
+      "pid": 61545,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f031": {
+      "vid": 13998,
+      "pid": 61489,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f041": {
+      "vid": 13998,
+      "pid": 61505,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f042": {
+      "vid": 13998,
+      "pid": 61506,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f043": {
+      "vid": 13998,
+      "pid": 61507,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f051": {
+      "vid": 13998,
+      "pid": 61521,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f021": {
+      "vid": 13998,
+      "pid": 61473,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_f024": {
+      "vid": 13998,
+      "pid": 61476,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0483_0010": {
+      "vid": 1155,
+      "pid": 16,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d7d_dcfc": {
+      "vid": 28029,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "16key_v105.bin"
+    },
+    "68bd_dcfc": {
+      "vid": 26813,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "version_101.bin"
+    },
+    "6d83_dc85": {
+      "vid": 28035,
+      "pid": 56453,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "12keyn0sd_v101.bin"
+    },
+    "0817_d18a": {
+      "vid": 2071,
+      "pid": 53642,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 102,
+      "firmware_file": "16keyhubn4_v102.bin"
+    },
+    "0818_d18a": {
+      "vid": 2072,
+      "pid": 53642,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "16keyhubn2_v101.bin"
+    },
+    "0819_d18a": {
+      "vid": 2073,
+      "pid": 53642,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "12keyhubn3_v101.bin"
+    },
+    "6d7b_dcfa": {
+      "vid": 28027,
+      "pid": 56570,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 106,
+      "firmware_file": "3key_v106.bin"
+    },
+    "6d7c_dcfb": {
+      "vid": 28028,
+      "pid": 56571,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "4key_v105.bin"
+    },
+    "6d7e_dcfd": {
+      "vid": 28030,
+      "pid": 56573,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "15key_v105.bin"
+    },
+    "6d7f_dcfe": {
+      "vid": 28031,
+      "pid": 56574,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "9key_v105.bin"
+    },
+    "6d80_dc81": {
+      "vid": 28032,
+      "pid": 56449,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "6key_v105.bin"
+    },
+    "6d81_dc82": {
+      "vid": 28033,
+      "pid": 56450,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "8key_v105.bin"
+    },
+    "6d82_dc83": {
+      "vid": 28034,
+      "pid": 56451,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "10key_v105.bin"
+    },
+    "6d83_dc84": {
+      "vid": 28035,
+      "pid": 56452,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 105,
+      "firmware_file": "12key_v105.bin"
+    },
+    "6d83_dcfa": {
+      "vid": 28035,
+      "pid": 56570,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "6keyhub_v101.bin"
+    },
+    "0817_dcfb": {
+      "vid": 2071,
+      "pid": 56571,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 104,
+      "firmware_file": "rfk98_v104.bin"
+    },
+    "0816_246d": {
+      "vid": 2070,
+      "pid": 9325,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "3keysd_v105.bin"
+    },
+    "0816_246e": {
+      "vid": 2070,
+      "pid": 9326,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "4keysd_v105.bin"
+    },
+    "0816_246f": {
+      "vid": 2070,
+      "pid": 9327,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "6keysd_v105.bin"
+    },
+    "0816_2470": {
+      "vid": 2070,
+      "pid": 9328,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "8keysd_v105.bin"
+    },
+    "0816_2471": {
+      "vid": 2070,
+      "pid": 9329,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "9keysd_v105.bin"
+    },
+    "0816_2472": {
+      "vid": 2070,
+      "pid": 9330,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "10keysd_v105.bin"
+    },
+    "0816_2473": {
+      "vid": 2070,
+      "pid": 9331,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "12keysd_v105.bin"
+    },
+    "0816_2474": {
+      "vid": 2070,
+      "pid": 9332,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "15keysd_v105.bin"
+    },
+    "0816_2475": {
+      "vid": 2070,
+      "pid": 9333,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "16keysd_v105.bin"
+    },
+    "0816_2476": {
+      "vid": 2070,
+      "pid": 9334,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 102,
+      "firmware_file": "16keyhubn4sd_v102.bin"
+    },
+    "0816_2477": {
+      "vid": 2070,
+      "pid": 9335,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 102,
+      "firmware_file": "16keyhubn2sd_v102.bin"
+    },
+    "0816_2478": {
+      "vid": 2070,
+      "pid": 9336,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 102,
+      "firmware_file": "12keyhubn3sd_v102.bin"
+    },
+    "0816_2479": {
+      "vid": 2070,
+      "pid": 9337,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 102,
+      "firmware_file": "6keyhubsd_v102.bin"
+    },
+    "0818_dcfa": {
+      "vid": 2072,
+      "pid": 56570,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "version_101.bin"
+    },
+    "08a1_dcfc": {
+      "vid": 2209,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "08a5_dcfc": {
+      "vid": 2213,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d02_dcfc": {
+      "vid": 27906,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "08ae_dcfb": {
+      "vid": 2222,
+      "pid": 56571,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "05ac_021d": {
+      "vid": 1452,
+      "pid": 541,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "05ac_024f": {
+      "vid": 1452,
+      "pid": 591,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d03_dcfc": {
+      "vid": 27907,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d04_dcfc": {
+      "vid": 27908,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d05_dcfc": {
+      "vid": 27909,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d06_dcfc": {
+      "vid": 27910,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "08a3_1cfc": {
+      "vid": 2211,
+      "pid": 7420,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "08a3_2cfc": {
+      "vid": 2211,
+      "pid": 11516,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "08a3_3cfc": {
+      "vid": 2211,
+      "pid": 15612,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_fe9c": {
+      "vid": 13998,
+      "pid": 65180,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "AK110M_UK_V101.bin"
+    },
+    "36ae_feab": {
+      "vid": 13998,
+      "pid": 65195,
+      "usage_page": 65280,
+      "usage": 1,
+      "version": 1,
+      "firmware_file": "36ae_feab.bin"
+    },
+    "36ae_febb": {
+      "vid": 13998,
+      "pid": 65211,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 2,
+      "firmware_file": "36ae_febb.bin"
+    },
+    "36ae_febc": {
+      "vid": 13998,
+      "pid": 65212,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 1,
+      "firmware_file": "36ae_febc.bin"
+    },
+    "36ae_fead": {
+      "vid": 13998,
+      "pid": 65197,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 1,
+      "firmware_file": "36ae_fead.bin"
+    },
+    "36ae_febd": {
+      "vid": 13998,
+      "pid": 65213,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 3,
+      "firmware_file": "36ae_febd.bin"
+    },
+    "36ae_febe": {
+      "vid": 13998,
+      "pid": 65214,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 5,
+      "firmware_file": "36ae_febe.bin"
+    },
+    "36ae_feac": {
+      "vid": 13998,
+      "pid": 65196,
+      "usage_page": 65280,
+      "usage": 1,
+      "version": 1,
+      "firmware_file": "36ae_feac.bin"
+    },
+    "36ae_feec": {
+      "vid": 13998,
+      "pid": 65260,
+      "usage_page": 65280,
+      "usage": 1,
+      "version": 1,
+      "firmware_file": "36ae_feec.bin"
+    },
+    "36ae_feed": {
+      "vid": 13998,
+      "pid": 65261,
+      "usage_page": 65280,
+      "usage": 1,
+      "version": 1,
+      "firmware_file": "36ae_feed.bin"
+    },
+    "0816_024c": {
+      "vid": 2070,
+      "pid": 588,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "6d07_dcfc": {
+      "vid": 27911,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_021d": {
+      "vid": 2070,
+      "pid": 541,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_021f": {
+      "vid": 2070,
+      "pid": 543,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 0,
+      "firmware_file": "gamekb17_v121.bin"
+    },
+    "05ac_0250": {
+      "vid": 1452,
+      "pid": 592,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "05ac_021e": {
+      "vid": 1452,
+      "pid": 542,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_0600": {
+      "vid": 2070,
+      "pid": 1536,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_0601": {
+      "vid": 2070,
+      "pid": 1537,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_0605": {
+      "vid": 2070,
+      "pid": 1541,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0250": {
+      "vid": 13742,
+      "pid": 592,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0251": {
+      "vid": 13742,
+      "pid": 593,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0252": {
+      "vid": 13742,
+      "pid": 594,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "3151_4010": {
+      "vid": 12625,
+      "pid": 16400,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_0220": {
+      "vid": 2070,
+      "pid": 544,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0818_dcfb": {
+      "vid": 2072,
+      "pid": 56571,
+      "usage_page": 65280,
+      "usage": 2,
+      "version": 101,
+      "firmware_file": "rfk98wired_v101.bin"
+    },
+    "0461_4003": {
+      "vid": 1121,
+      "pid": 16387,
+      "usage_page": 65280,
+      "usage": 1
+    },
+    "35ae_0253": {
+      "vid": 13742,
+      "pid": 595,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0254": {
+      "vid": 13742,
+      "pid": 596,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0255": {
+      "vid": 13742,
+      "pid": 597,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0256": {
+      "vid": 13742,
+      "pid": 598,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0257": {
+      "vid": 13742,
+      "pid": 599,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0461_4001": {
+      "vid": 1121,
+      "pid": 16385,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0461_4002": {
+      "vid": 1121,
+      "pid": 16386,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_4002": {
+      "vid": 13998,
+      "pid": 16386,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_0258": {
+      "vid": 13742,
+      "pid": 600,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "35ae_dcfc": {
+      "vid": 13742,
+      "pid": 56572,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0261": {
+      "vid": 13998,
+      "pid": 609,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_021f": {
+      "vid": 13998,
+      "pid": 543,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0257": {
+      "vid": 13998,
+      "pid": 599,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0258": {
+      "vid": 13998,
+      "pid": 600,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0259": {
+      "vid": 13998,
+      "pid": 601,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_4003": {
+      "vid": 13998,
+      "pid": 16387,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_1903": {
+      "vid": 13998,
+      "pid": 6403,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_06a1": {
+      "vid": 2070,
+      "pid": 1697,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_06a0": {
+      "vid": 2070,
+      "pid": 1696,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0220": {
+      "vid": 13998,
+      "pid": 544,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_4001": {
+      "vid": 13998,
+      "pid": 16385,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0260": {
+      "vid": 13998,
+      "pid": 608,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0262": {
+      "vid": 13998,
+      "pid": 610,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_021e": {
+      "vid": 13998,
+      "pid": 542,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0263": {
+      "vid": 13998,
+      "pid": 611,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0264": {
+      "vid": 13998,
+      "pid": 612,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0265": {
+      "vid": 13998,
+      "pid": 613,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0266": {
+      "vid": 13998,
+      "pid": 614,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0267": {
+      "vid": 13998,
+      "pid": 615,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_1904": {
+      "vid": 13998,
+      "pid": 6404,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_4004": {
+      "vid": 13998,
+      "pid": 16388,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_1433": {
+      "vid": 13998,
+      "pid": 5171,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_1434": {
+      "vid": 13998,
+      "pid": 5172,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_4005": {
+      "vid": 13998,
+      "pid": 16389,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_021d": {
+      "vid": 13998,
+      "pid": 541,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_1905": {
+      "vid": 13998,
+      "pid": 6405,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0269": {
+      "vid": 13998,
+      "pid": 617,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "36ae_0268": {
+      "vid": 13998,
+      "pid": 616,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_06ab": {
+      "vid": 2070,
+      "pid": 1707,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_060a": {
+      "vid": 2070,
+      "pid": 1546,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_060b": {
+      "vid": 2070,
+      "pid": 1547,
+      "usage_page": 65280,
+      "usage": 2
+    },
+    "0816_060c": {
+      "vid": 2070,
+      "pid": 1548,
+      "usage_page": 65280,
+      "usage": 2
+    }
+  }
+}
